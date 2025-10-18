@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Care by เอก - ขาย & ซ่อมมือถือครบวงจร (Premium)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-microchip accent-text"></i> MOBILE CARE <span class="by-text">by เอก</span>
+            </div>
+            <nav class="main-nav">
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#buy-section">ซื้อ/แลกเปลี่ยน</a>
+            <a href="index.html#repair-section">บริการซ่อม</a>
+             <div class="user-actions">
+        <a href="cart.html" title="ตะกร้าสินค้า" class="cart-icon-container">
+            <i class="fas fa-shopping-cart"></i> 
+            <span id="cart-count" class="cart-badge">0</span> </a>
+            <a href="account.html" title="บัญชีของฉัน">
+        <i class="fas fa-user-circle" style="font-size: 1.1rem; margin-left: 15px; color: #0B1C4B;"></i>
+    </a>
+        <i class="fas fa-search"></i>
+    </div>
+</nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="sub-heading accent-text">The Best Place for Your Mobile Life</span>
+                <h1>ซื้อเครื่องใหม่ ซ่อมเครื่องเก่า? <br>จัดการให้จบด้วย **ช่างเอก**</h1>
+                <p>เรามอบประสบการณ์ที่น่าเชื่อถือ ทั้งการขายโทรศัพท์คุณภาพสูงและการซ่อมโดยผู้เชี่ยวชาญตัวจริง</p>
+                <div class="dual-cta-buttons">
+                    <button class="cta-button buy-cta" onclick="document.location.href='#buy-section'">
+                        <i class="fas fa-cart-plus"></i> SHOP NOW
+                    </button>
+                    <button class="cta-button repair-cta" onclick="document.location.href='#repair-section'">
+                        <i class="fas fa-tools"></i> BOOK REPAIR
+                    </button>
+                </div>
+            </div>
+            <div class="image-display">
+                <img src="https://via.placeholder.com/450x450/4B0082/FFFFFF?text=Modern+Smartphone+Service" alt="ขายและซ่อมมือถือ" class="main-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="buy-section" class="section-padding light-bg">
+        <div class="container">
+            <h2 class="section-title">✨ **Hot Deals** โทรศัพท์มือถือแนะนำ</h2>
+            <div class="product-grid">
+                <div class="product-card" data-id="smartphone-pro-max"> 
+    <img src="https://via.placeholder.com/250x250/3498DB/FFFFFF?text=Phone+Model+A" alt="โทรศัพท์ A">
+    <h4>Smartphone Pro Max (New!)</h4>
+    <span class="badge blue-bg">NEW</span>
+    <p class="price price-tag">฿38,900</p> <button class="card-btn buy-cta"><i class="fas fa-shopping-basket"></i> Buy Now</button>
+</div>
+
+<div class="product-card" data-id="pre-owned-grade-a">
+    <img src="https://via.placeholder.com/250x250/2ECC71/FFFFFF?text=Phone+Model+B+Used" alt="โทรศัพท์ B มือสอง">
+    <h4>Pre-Owned Grade A (Used)</h4>
+    <span class="badge accent-bg">SAVE</span>
+    <p class="price price-tag accent-text">฿18,500</p> <button class="card-btn buy-cta"><i class="fas fa-eye"></i> View Detail</button>
+</div>
+
+<div class="product-card" data-id="wireless-headphone">
+    <img src="https://via.placeholder.com/250x250/F39C12/FFFFFF?text=Accessory+C" alt="อุปกรณ์เสริม">
+    <h4>หูฟังไร้สายคุณภาพสูง</h4>
+    <span class="badge dark-blue-bg">TOP ACC.</span>
+    <p class="price price-tag">฿2,990</p> <button class="card-btn buy-cta"><i class="fas fa-shopping-basket"></i> Buy Now</button>
+</div>
+                <!-- <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250/3498DB/FFFFFF?text=Phone+Model+A" alt="โทรศัพท์ A">
+                    <h4>Smartphone Pro Max (New!)</h4>
+                    <span class="badge blue-bg">NEW</span>
+                    <p class="price">฿38,900</p>
+                    <button class="card-btn buy-cta"><i class="fas fa-shopping-basket"></i> Buy Now</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250/2ECC71/FFFFFF?text=Phone+Model+B+Used" alt="โทรศัพท์ B มือสอง">
+                    <h4>Pre-Owned Grade A (Used)</h4>
+                    <span class="badge accent-bg">SAVE</span>
+                    <p class="price accent-text">฿18,500</p>
+                    <button class="card-btn buy-cta"><i class="fas fa-eye"></i> View Detail</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/250x250/F39C12/FFFFFF?text=Accessory+C" alt="อุปกรณ์เสริม">
+                    <h4>หูฟังไร้สายคุณภาพสูง</h4>
+                    <span class="badge dark-blue-bg">TOP ACC.</span>
+                    <p class="price">฿2,990</p>
+                    <button class="card-btn buy-cta"><i class="fas fa-shopping-basket"></i> Buy Now</button>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <section id="repair-section" class="section-padding dark-blue-bg">
+        <div class="container">
+            <h2 class="section-title accent-text">🔧 **Fast & Reliable** บริการซ่อมด่วนโดยช่างผู้ชำนาญ</h2>
+            <div class="service-grid">
+                <div class="service-point">
+                    <i class="fas fa-display"></i>
+                    <h3>Screen Replacement</h3>
+                    <p>เปลี่ยนจอแท้/เทียบคุณภาพสูง รอรับได้</p>
+                </div>
+                <div class="service-point">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Battery Health</h3>
+                    <p>ตรวจสอบและเปลี่ยนแบตเตอรี่ พร้อมรับประกัน</p>
+                </div>
+                <div class="service-point">
+                    <i class="fas fa-fire-extinguisher"></i>
+                    <h3>Water Damage</h3>
+                    <p>กู้ชีพเครื่องตกน้ำ ด้วยเทคนิคเฉพาะ</p>
+                </div>
+                <div class="service-point">
+                    <i class="fas fa-hammer"></i>
+                    <h3>Component Repair</h3>
+                    <p>ซ่อมชิ้นส่วน กล้อง ลำโพง หรือพอร์ตชาร์จ</p>
+                </div>
+            </div>
+            <button class="cta-button repair-cta large-cta" onclick="document.location.href='#'">
+                <i class="fas fa-clipboard-list"></i> ตรวจสอบราคา & นัดหมายคิว
+            </button>
+        </div>
+    </section>
+    
+    <section class="section-padding light-bg">
+        <div class="container">
+            <h2 class="section-title">⭐ คำยืนยันจากลูกค้าของเรา</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"ซ่อมเร็วมาก! หน้าจอแตกเปลี่ยนใหม่ใสปิ๊ง ไม่ต้องรอนานเลยครับ ช่างเอกบริการดีเป็นกันเองสุดๆ"</p>
+                    <p class="client-name">- คุณธนพล (ซ่อมจอ)</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>"ซื้อเครื่องมือสองจากที่นี่ สภาพดีเหมือนใหม่ แถมราคาดีกว่าร้านอื่นมาก ประทับใจในคุณภาพสินค้าครับ"</p>
+                    <p class="client-name">- คุณสุชาดา (ซื้อเครื่อง)</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>"มาซ่อมบอร์ดที่อื่นไม่จบ ช่างเอกดูให้จบในวันเดียว! เป็นมืออาชีพจริงครับ แนะนำเลยถ้ามีปัญหายากๆ"</p>
+                    <p class="client-name">- คุณวิชัย (ซ่อมบอร์ด)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-info">
+                <p>Call Us: 0XX-XXX-XXXX | Location: ดูแผนที่ร้าน</p>
+            </div>
+            <p>&copy; 2025 Mobile Care by เอก. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

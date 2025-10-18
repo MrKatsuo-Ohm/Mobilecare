@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตะกร้าสินค้า | Mobile Care by เอก</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-microchip accent-text"></i> MOBILE CARE <span class="by-text">by เอก</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">หน้าแรก</a>
+                <a href="index.html#buy-section">ซื้อ/แลกเปลี่ยน</a>
+                <a href="index.html#repair-section">บริการซ่อม</a>
+                <div class="user-actions">
+                    <i class="fas fa-shopping-cart accent-text"></i> <i class="fas fa-search"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-padding light-bg">
+        <div class="container">
+            <h1 class="page-title"><i class="fas fa-shopping-cart accent-text"></i> ตะกร้าสินค้าของคุณ</h1>
+            
+            <div class="cart-layout">
+                <div class="cart-items-list">
+    
+    <div id="empty-cart-message" class="empty-cart-state" style="text-align: center; padding: 50px; background-color: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+        <i class="fas fa-box-open" style="font-size: 3rem; color: #FF7F50; margin-bottom: 15px;"></i>
+        <h3 style="color: #0B1C4B;">ตะกร้าสินค้าว่างเปล่า</h3>
+        <p style="color: #666;">คุณยังไม่ได้เลือกซื้อสินค้าหรืออุปกรณ์เสริมใดๆ</p>
+        <a href="index.html#buy-section" class="continue-shopping" style="margin-top: 20px; display: inline-block; padding: 10px 20px; background-color: #FF7F50; color: #fff; border-radius: 5px; text-decoration: none; font-weight: 700;">
+            เริ่มเลือกซื้อสินค้าจาก Mobile Care
+        </a>
+    </div>
+
+</div>
+                
+                <!-- <div class="cart-items-list">
+                    
+                    <div class="cart-item" data-price="38900" data-quantity="1">
+                        <img src="https://via.placeholder.com/100x100/3498DB/FFFFFF?text=Phone+A" alt="Smartphone Pro Max">
+                        <div class="item-details">
+                            <h4>Smartphone Pro Max (New!)</h4>
+                            <p class="item-info">สีดำ Midnight / 256GB</p>
+                            <p class="item-price">฿38,900</p>
+                        </div>
+                        <div class="item-quantity">
+                            <button class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                            <input type="number" value="1" min="1" onchange="updateTotal(this)">
+                            <button class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                        </div>
+                        <p class="item-total" data-total="38900">฿38,900</p>
+                        <button class="remove-btn" onclick="removeItem(this)"><i class="fas fa-times"></i></button>
+                    </div>
+
+                    <div class="cart-item" data-price="2990" data-quantity="2">
+                        <img src="https://via.placeholder.com/100x100/F39C12/FFFFFF?text=Acc+C" alt="หูฟังไร้สาย">
+                        <div class="item-details">
+                            <h4>หูฟังไร้สายคุณภาพสูง (White)</h4>
+                            <p class="item-info">รับประกัน 1 ปี</p>
+                            <p class="item-price">฿2,990</p>
+                        </div>
+                        <div class="item-quantity">
+                            <button class="qty-btn" onclick="updateQuantity(this, -1)">-</button>
+                            <input type="number" value="2" min="1" onchange="updateTotal(this)">
+                            <button class="qty-btn" onclick="updateQuantity(this, 1)">+</button>
+                        </div>
+                        <p class="item-total" data-total="5980">฿5,980</p>
+                        <button class="remove-btn" onclick="removeItem(this)"><i class="fas fa-times"></i></button>
+                    </div> -->
+                    
+                </div>
+                
+                <div class="cart-summary dark-blue-bg">
+                    <h3>สรุปยอดคำสั่งซื้อ</h3>
+                    <div class="summary-line">
+                        <span>ราคารวมสินค้า (2 รายการ)</span>
+                        <span id="subtotal">฿44,880</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>ค่าจัดส่ง</span>
+                        <span class="free-shipping">FREE!</span>
+                    </div>
+                    <div class="summary-line total-line">
+                        <span>ยอดรวมสุทธิ</span>
+                        <span id="grand-total" class="accent-text">฿44,880</span>
+                    </div>
+                    
+                    <button class="checkout-btn buy-cta large-cta">
+                        <i class="fas fa-credit-card"></i> ดำเนินการชำระเงิน
+                    </button>
+
+                    <a href="index.html#buy-section" class="continue-shopping">
+                        <i class="fas fa-arrow-left"></i> เลือกซื้อสินค้าต่อ
+                    </a>
+                </div>
+
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mobile Care by เอก. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // เรียกใช้ฟังก์ชันคำนวณยอดรวมทันทีเมื่อโหลดหน้า Cart
+            calculateCartTotal();
+
+            // เพิ่ม Event Listener สำหรับปุ่ม Checkout
+            const checkoutBtn = document.querySelector('.checkout-btn');
+            if (checkoutBtn) {
+                checkoutBtn.addEventListener('click', function() {
+                    alert('✅ ขอบคุณครับ! กำลังนำคุณไปสู่หน้าชำระเงินอย่างปลอดภัย');
+                });
+            }
+        });
+
+        function calculateCartTotal() {
+            let subtotal = 0;
+            const items = document.querySelectorAll('.cart-item');
+            
+            items.forEach(item => {
+                const price = parseFloat(item.getAttribute('data-price'));
+                const quantityInput = item.querySelector('input[type="number"]');
+                const quantity = parseInt(quantityInput.value);
+                
+                const itemTotal = price * quantity;
+                subtotal += itemTotal;
+                
+                // อัพเดทผลรวมย่อยของแต่ละรายการ
+                const totalElement = item.querySelector('.item-total');
+                totalElement.textContent = `฿${itemTotal.toLocaleString('en-US')}`;
+                totalElement.setAttribute('data-total', itemTotal);
+            });
+
+            const shipping = 0; // ในตัวอย่างนี้ให้จัดส่งฟรี
+            const grandTotal = subtotal + shipping;
+
+            document.getElementById('subtotal').textContent = `฿${subtotal.toLocaleString('en-US')}`;
+            document.getElementById('grand-total').textContent = `฿${grandTotal.toLocaleString('en-US')}`;
+        }
+        
+        function updateQuantity(button, change) {
+            const input = button.parentNode.querySelector('input[type="number"]');
+            let quantity = parseInt(input.value);
+            quantity += change;
+
+            if (quantity < 1) {
+                quantity = 1; // ป้องกันไม่ให้ต่ำกว่า 1
+            }
+            
+            input.value = quantity;
+            updateTotal(input);
+        }
+
+        function updateTotal(input) {
+            // อัพเดท data-quantity ใน div หลัก
+            const item = input.closest('.cart-item');
+            item.setAttribute('data-quantity', input.value);
+            
+            calculateCartTotal();
+        }
+
+        function removeItem(button) {
+            if (confirm('ต้องการลบสินค้ารายการนี้ออกจากตะกร้าหรือไม่?')) {
+                const item = button.closest('.cart-item');
+                item.remove();
+                calculateCartTotal(); // คำนวณยอดรวมใหม่หลังลบ
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ/ลงทะเบียน | Mobile Care by เอก</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .account-page {
+            padding: 80px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 80vh;
+            background-color: #f0f4f8; /* พื้นหลังสีอ่อน */
+        }
+        .form-container {
+            width: 90%;
+            max-width: 450px;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .form-header {
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-around;
+            border-bottom: 2px solid #eee;
+        }
+        .form-header span {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #777;
+            padding-bottom: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .form-header .active {
+            color: #0B1C4B;
+            border-bottom: 3px solid #FF7F50; /* ใช้สีส้มเน้น */
+        }
+        
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #333;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 1rem;
+        }
+        .form-button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #1E88E5; /* สีน้ำเงิน */
+            color: #fff;
+            transition: background-color 0.3s;
+        }
+        .form-button:hover {
+            background-color: #FF7F50; /* สีส้มเมื่อ hover */
+        }
+        .forgot-password {
+            display: block;
+            margin-top: 15px;
+            color: #777;
+            font-size: 0.9rem;
+            text-decoration: none;
+        }
+        .register-form {
+            display: none; /* ซ่อนฟอร์มลงทะเบียนเริ่มต้น */
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-microchip accent-text"></i> MOBILE CARE <span class="by-text">by เอก</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">หน้าแรก</a>
+                <a href="cart.html" title="ตะกร้าสินค้า"><i class="fas fa-shopping-cart"></i></a>
+                <a href="#" class="active-nav">บัญชีของฉัน</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="account-page">
+        <div class="form-container">
+            <div class="form-header">
+                <span id="login-tab" class="active" onclick="showForm('login')">เข้าสู่ระบบ</span>
+                <span id="register-tab" onclick="showForm('register')">ลงทะเบียน</span>
+            </div>
+
+            <form id="login-form" class="login-form">
+                <div class="input-group">
+                    <label for="login-email">อีเมล</label>
+                    <input type="email" id="login-email" placeholder="email@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="login-password">รหัสผ่าน</label>
+                    <input type="password" id="login-password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="form-button">เข้าสู่ระบบ Mobile Care</button>
+                <a href="#" class="forgot-password">ลืมรหัสผ่าน?</a>
+            </form>
+
+            <form id="register-form" class="register-form">
+                <div class="input-group">
+                    <label for="register-name">ชื่อ-นามสกุล</label>
+                    <input type="text" id="register-name" placeholder="ชื่อ-นามสกุล" required>
+                </div>
+                 <div class="input-group">
+                    <label for="register-phone">เบอร์โทรศัพท์</label>
+                    <input type="tel" id="register-phone" placeholder="08x-xxxxxxx" required>
+                </div>
+                <div class="input-group">
+                    <label for="register-email">อีเมล</label>
+                    <input type="email" id="register-email" placeholder="email@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="register-password">รหัสผ่าน</label>
+                    <input type="password" id="register-password" placeholder="ตั้งรหัสผ่าน (6 ตัวขึ้นไป)" required>
+                </div>
+                <button type="submit" class="form-button">ลงทะเบียน</button>
+            </form>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mobile Care by เอก. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function showForm(formType) {
+            const loginForm = document.getElementById('login-form');
+            const registerForm = document.getElementById('register-form');
+            const loginTab = document.getElementById('login-tab');
+            const registerTab = document.getElementById('register-tab');
+
+            if (formType === 'login') {
+                loginForm.style.display = 'block';
+                registerForm.style.display = 'none';
+                loginTab.classList.add('active');
+                registerTab.classList.remove('active');
+            } else {
+                loginForm.style.display = 'none';
+                registerForm.style.display = 'block';
+                loginTab.classList.remove('active');
+                registerTab.classList.add('active');
+            }
+        }
+        
+        // เพิ่มฟังก์ชันแจ้งเตือนเมื่อกด Submit
+        document.getElementById('login-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('✅ เข้าสู่ระบบสำเร็จ! ยินดีต้อนรับกลับ Mobile Care by เอก');
+            // ในการใช้งานจริง: ต้องส่งข้อมูลไปตรวจสอบที่ Server
+        });
+        
+        document.getElementById('register-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('🎉 ลงทะเบียนสำเร็จ! คุณสามารถเข้าสู่ระบบเพื่อเริ่มใช้งานได้ทันที');
+            // ในการใช้งานจริง: ต้องส่งข้อมูลไปบันทึกที่ Server
+            showForm('login'); // กลับไปหน้า Login หลังลงทะเบียน
+        });
+
+    </script>
+</body>
+</html>
